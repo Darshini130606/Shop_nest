@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopNest | Discover. Shop. Experience.</title>
+    <!-- Premium Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+    <!-- Toast Notification Container -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- Navigation Header -->
+    <header class="main-header glass animate-fade-in">
+        <div class="header-container">
+            <a href="#home" class="logo">Shop<span>Nest</span></a>
+            
+            <nav class="nav-links">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#products" class="nav-link">Products</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="header-actions">
+                <div class="search-wrapper">
+                    <input type="text" id="global-search" placeholder="Search premium items..." autocomplete="off">
+                    <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                    <div id="search-suggestions" class="search-suggestions glass hidden"></div>
+                </div>
+                
+                <button id="theme-toggle" class="action-btn" title="Toggle Theme">
+                    <i class="fa-solid fa-sun"></i>
+                </button>
+                
+                <a href="#wishlist" class="action-btn wishlist-trigger">
+                    <i class="fa-regular fa-heart"></i>
+                    <span class="badge" id="wishlist-count">0</span>
+                </a>
+                
+                <a href="#cart" class="action-btn cart-trigger">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="badge" id="cart-count">0</span>
+                </a>
+
+                <button id="mobile-menu-toggle" class="action-btn mobile-only">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Drawer Navigation -->
+    <div id="mobile-drawer" class="mobile-drawer glass">
+        <div class="drawer-header">
+            <span class="logo">Shop<span>Nest</span></span>
+            <button id="mobile-menu-close" class="action-btn"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <nav class="drawer-links">
+            <a href="#home" class="drawer-link">Home</a>
+            <a href="#products" class="drawer-link">Products</a>
+            <a href="#about" class="drawer-link">About</a>
+            <a href="#contact" class="drawer-link">Contact</a>
+            <a href="#wishlist" class="drawer-link">Wishlist</a>
+            <a href="#cart" class="drawer-link">Shopping Cart</a>
+        </nav>
+    </div>
+
+    <!-- Dynamic Router Viewport Container -->
+    <main id="router-viewport">
+        <!-- Core JavaScript injects structural sub-pages contextually here -->
+    </main>
+
+    <!-- Global Footer Component -->
+    <footer class="main-footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="#home" class="logo">Shop<span>Nest</span></a>
+                <p>Elevating the modern retail experience through exceptional craft, premium quality, and effortless interface design.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+                </div>
+            </div>
+            <div>
+                <h3>Explore</h3>
+                <ul>
+                    <li><a href="#products">All Collections</a></li>
+                    <li><a href="#products">Featured Hardware</a></li>
+                    <li><a href="#products">Minimalist Wear</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Company</h3>
+                <ul>
+                    <li><a href="#about">Our Story</a></li>
+                    <li><a href="#contact">Get in Touch</a></li>
+                    <li><a href="#">Privacy Protocol</a></li>
+                </ul>
+            </div>
+            <div class="footer-newsletter">
+                <h3>Newsletter</h3>
+                <p>Join the inner circle for early access and seasonal capsules.</p>
+                <form id="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed successfully!');">
+                    <input type="email" placeholder="Enter email address" required>
+                    <button type="submit">Join</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 ShopNest Inc. Built for Capstone Evaluation. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Trigger -->
+    <button id="back-to-top" class="back-to-top"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <!-- Application Script Architecture -->
+    <script src="js/data.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
